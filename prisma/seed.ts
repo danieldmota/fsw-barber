@@ -1,4 +1,4 @@
-import { prisma } from '../lib/db.js'
+import { prisma } from '../app/_lib/db.js'
 
 async function seedDatabase() {
   try {
